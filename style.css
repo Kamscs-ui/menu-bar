@@ -1,0 +1,132 @@
+body{
+    font-family: 'Source code pro' , calibri , serif;
+    margin: 0px;
+    padding: 0px;
+}
+nav{
+    width: 100%;
+    background-color: #424558;
+}
+nav > ul{
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+nav > ul::after{
+    content: "";
+    display: block;
+    clear: both;
+}
+nav > ul > li{
+    float: left;/*permet aux éléments de s'aligner cote à cote*/
+    position: relative;/*faciliter le positionnement*/
+}
+nav > ul > li > a{
+    padding: 20px 30px;
+    color: #FFF;
+}
+nav > ul > li:hover a{
+    padding: 15px 30px 20px 30px;
+}
+nav li{
+    list-style-type: none;
+}
+.submenu{
+    display: none;
+}
+nav a{
+    display: inline-block;
+    text-decoration: none;
+}
+nav li:hover .submenu{/*pour afficher le sous menu quand la souris passe sur nos éléments nav*/
+    display: inline-block;
+    position: absolute;
+    top: 100%;
+    left: 0px;
+    padding: 0px;
+    z-index: 1000;
+}
+.submenu li{
+    border-bottom: 1px solid #CCC;
+}
+.submenu li a{
+    padding: 15px 30px;
+    font-size: 13px;
+    color: #222538;
+    width: 270px;
+}
+.menu-html:hover{
+    background-color: rgba(228,77,38,0.15);
+    border-top: 5px solid #e44d26;
+}
+.menu-css:hover{
+    background-color: rgba(000,112,192,0.15);
+    border-top: 5px solid #0070bb;
+}
+.menu-js:hover{
+    background-color: rgba(241,211,79,0.15);
+    border-top: 5px solid #f1dc4f;
+}
+.menu-contact:hover{
+    background-color: rgba(220,220,220,0.15);
+    border-top: 5px solid #BBB;
+}
+.menu-html .submenu{
+    background-color: rgb(230,100,40);
+}
+.menu-css .submenu{
+    background-color: rgb(000,160,240);
+}
+.menu-js .submenu{
+    background-color: rgb(250,215,100);
+}
+.menu-contact .submenu{
+    background-color: #bbbbbb;
+}
+.submenu li:hover a{
+    color: #EEE;
+    font-weight: bold;
+}
+.menu-html .submenu li:hover{
+    background-color: rgb(210,77,60);
+}
+.menu-css .submenu li:hover{
+    background-color: rgb(000,115,200);
+}
+.menu-js .submenu li:hover{
+    background-color: rgb(200,165,75);
+}
+.menu-contact .submenu li:hover{
+    background-color: #939393;
+}
+
+@media screen and (max-width: 768px) {
+    nav > ul {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    nav > ul > li {
+        float: none;
+        width: 100%;
+        text-align: center;
+    }
+    
+    nav > ul > li > a {
+        width: 100%;
+        box-sizing: border-box;
+    }
+    
+    nav li:hover .submenu {
+        position: static;
+        width: 100%;
+    }
+    
+    .submenu li a {
+        width: 100%;
+        box-sizing: border-box;
+        text-align: center;
+    }
+}
